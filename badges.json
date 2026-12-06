@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1796552727964,
+  "updated": 1796567221253,
   "users": [
     {
       "id": 2109180304,
@@ -10,7 +10,7 @@
     {
       "id": 5078549742,
       "doc": 5247133031235329609,
-      "text": "."
+      "text": "любимая"
     },
     {
       "id": 5714769221,
@@ -18,5 +18,5 @@
       "text": "dev"
     }
   ],
-  "sig": "MEYCIQCEP75TCdm9Fc\/lFwcdAM+CNdXL7NPfFSn+dLLsLv52bAIhAIXcUptHTkVOLTN6HpTaelwPOqQ6PncDbQteMD4yH41q"
+  "sig": "MEUCIQC3M\/\/w2or4Icakail8WBYCrn\/joYGEx7PsfFKj0pa52wIgZfX6hM5U6UuHD\/bBpey0Rja1hTTLr2VrAvQz3pxvaSU="
 }
