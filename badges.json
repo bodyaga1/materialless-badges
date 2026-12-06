@@ -1,12 +1,17 @@
 {
   "v": 1,
-  "updated": 1796548150176,
+  "updated": 1796548495469,
   "users": [
     {
       "id": 2109180304,
       "doc": 5249273776079640466,
       "text": "developer"
+    },
+    {
+      "id": 5714769221,
+      "doc": 5249273776079640466,
+      "text": "dev"
     }
   ],
-  "sig": "MEUCIDzx1U9vj0NVjFeGRGnY1SzCM21Jfv8ns8ksQddI65XhAiEA9mFnKiTZ4JuKerKhPcIXs8KjFCBAH4XkqshmJmhVda0="
+  "sig": "MEYCIQCmw31yf7RjmQSRtIrNaeUMpmdx27ep1ZwW++YNNvH3dQIhAJD\/kes0cQW2vcVDSpNS2TR3dfSfbXhB3VI36AhJqQoL"
 }
