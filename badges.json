@@ -1,15 +1,15 @@
 {
   "v": 1,
-  "updated": 1796642149968,
+  "updated": 1796643448632,
   "users": [
     {
       "id": 2109180304,
       "doc": 5319161050128459957,
-      "text": "test",
+      "text": "developer",
       "badges": [
         {
           "doc": 5319161050128459957,
-          "text": "test"
+          "text": "developer"
         }
       ]
     },
@@ -51,5 +51,5 @@
       ]
     }
   ],
-  "sig": "MEUCIFSI+ZEZi8fULQQw9tvgs4kxPyEXW29tsuYnmfRfPEmBAiEA62wZTfYJx7bI9dwLi+zjUJLikYMGDWHdct1EiUvSmwA="
+  "sig": "MEUCIQCPuL+9RpO6mEhayhub1CVKlyPdQ3uexsbGpkA0RBe+nwIgIGPJHhj5dk8HBqh2lDKaUfMT0+WMSrqPmA83Yomb7gc="
 }
