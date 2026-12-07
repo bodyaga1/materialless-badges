@@ -1,27 +1,51 @@
 {
   "v": 1,
-  "updated": 1796581392929,
+  "updated": 1796623029771,
   "users": [
     {
       "id": 2109180304,
       "doc": 5249273776079640466,
-      "text": "developer"
+      "text": "developer",
+      "badges": [
+        {
+          "doc": 5249273776079640466,
+          "text": "developer"
+        }
+      ]
     },
     {
       "id": 5061371599,
       "doc": 5474686055049360097,
-      "text": "tester"
+      "text": "tester",
+      "badges": [
+        {
+          "doc": 5474686055049360097,
+          "text": "tester"
+        }
+      ]
     },
     {
       "id": 5078549742,
       "doc": 5470092785094765546,
-      "text": "любимая"
+      "text": "любимая",
+      "badges": [
+        {
+          "doc": 5470092785094765546,
+          "text": "любимая"
+        }
+      ]
     },
     {
       "id": 5714769221,
       "doc": 5249273776079640466,
-      "text": "developer"
+      "text": "developer",
+      "badges": [
+        {
+          "doc": 5249273776079640466,
+          "text": "developer"
+        }
+      ]
     }
   ],
-  "sig": "MEYCIQDuH\/CO1AIKVJ\/ME28MT9XHTMpiTNRCFVcoJdQFhOCMZwIhALaB3Gs\/cgpGAnFS5HaoVKLj3DH64m8Vd1guZzg7nLC\/"
+  "sig": "MEUCICw3AZtfCvlSvBDDHLG3bU0G7Z9OjCaY9ImapnH9kF3vAiEA9OvLj1Evp7Xb1SxPRjkuUh1We77s+qubSMxE4VgyZfU="
 }
