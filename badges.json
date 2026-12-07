@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1796643448632,
+  "updated": 1796662628622,
   "users": [
     {
       "id": 2109180304,
@@ -43,13 +43,9 @@
         {
           "doc": 5319161050128459957,
           "text": "developer"
-        },
-        {
-          "doc": 5425081124105777976,
-          "text": "for fun"
         }
       ]
     }
   ],
-  "sig": "MEUCIQCPuL+9RpO6mEhayhub1CVKlyPdQ3uexsbGpkA0RBe+nwIgIGPJHhj5dk8HBqh2lDKaUfMT0+WMSrqPmA83Yomb7gc="
+  "sig": "MEQCIDLGJ5lEWbdh5sb2hIXqjLcwqImMwWQoYWgBjIO801MJAiB5LzLENXDFb49iOZ1bGjT+VaLXJjD6H+LzoZrcRj80Iw=="
 }
