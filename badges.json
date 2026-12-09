@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1796818373601,
+  "updated": 1796818378584,
   "users": [
     {
       "id": -2637021263,
@@ -27,11 +27,11 @@
     {
       "id": 5078549742,
       "doc": 5470092785094765546,
-      "text": "Dev's wife",
+      "text": "fev's wife",
       "badges": [
         {
           "doc": 5470092785094765546,
-          "text": "Dev's wife"
+          "text": "fev's wife"
         }
       ]
     },
@@ -47,5 +47,5 @@
       ]
     }
   ],
-  "sig": "MEUCIAtCxr+xekT09esxjUdl+8hjijULoAecHI+Vw9sMzIvEAiEAzN+goMPPnRPOr6pJqQ29G+gR6e04Y6bFiiw4fp65AlU="
+  "sig": "MEQCICZXajX7i0bPnQksOxpZcXUCXrhpE38TpYm0x6kywvVYAiALg1Y5VnNalT9lZ4BOVJ0bYlUx8HPWy2iS9cXyS0tzdg=="
 }
