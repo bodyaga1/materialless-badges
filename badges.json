@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797195334377,
+  "updated": 1797195340493,
   "users": [
     {
       "id": -2637021263,
@@ -70,15 +70,15 @@
     },
     {
       "id": 8377586349,
-      "doc": 5330396074689436962,
+      "doc": 5267373150517076142,
       "text": "даня",
       "badges": [
         {
-          "doc": 5330396074689436962,
+          "doc": 5267373150517076142,
           "text": "даня"
         }
       ]
     }
   ],
-  "sig": "MEYCIQDsYUzBRYWAMRjZKfLLOookN1t0UIUIl2cZc8ECuayN9AIhAPyVMbBBFeTraFWJDc51slWinpex2MGWlC3939LBVy56"
+  "sig": "MEYCIQC\/pR1WCNSJ\/4vSzlOGT9UOAbmf1j0Moq3hVoY3HWvZ3gIhAJDMI2v8LnpZLXkLC9F5\/8oLA4xFRPbDr4NvFAMWsV2V"
 }
