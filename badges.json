@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797243680904,
+  "updated": 1797243718482,
   "refresh": 15,
   "users": [
     {
@@ -70,13 +70,9 @@
         {
           "doc": 5319161050128459957,
           "text": ""
-        },
-        {
-          "doc": 5413694143601842851,
-          "text": ""
         }
       ]
     }
   ],
-  "sig": "MEQCIFbPwFOC0Ws+Y9CvPvU4pABoX7cr7c5TXdo5VzlY+GwEAiB0Up8+R0b7pJ06kTbqmJaPTgBNHfkdYlWLgaJzzBfMTQ=="
+  "sig": "MEYCIQCjhiPAvzb816WIXDeoPXG4RLsqmNpR8DBrbR\/xNRFIcAIhALSImtxz+cZ+NLl2Y1baCyp2FggR3byyDC8OX\/404sNw"
 }
