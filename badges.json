@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797243718482,
+  "updated": 1797243721055,
   "refresh": 15,
   "users": [
     {
@@ -66,13 +66,9 @@
         {
           "doc": 5267373150517076142,
           "text": "даня"
-        },
-        {
-          "doc": 5319161050128459957,
-          "text": ""
         }
       ]
     }
   ],
-  "sig": "MEYCIQCjhiPAvzb816WIXDeoPXG4RLsqmNpR8DBrbR\/xNRFIcAIhALSImtxz+cZ+NLl2Y1baCyp2FggR3byyDC8OX\/404sNw"
+  "sig": "MEUCIF9L6GHelQUp0Cj+idLYToh+Tq0NaqoYx6ikVIaD6DbtAiEA2sWy49IopZDpfpgIdsYFCFgmdzTocyBpE7PasCeM3cI="
 }
