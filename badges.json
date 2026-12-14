@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797195340493,
+  "updated": 1797234427766,
   "users": [
     {
       "id": -2637021263,
@@ -21,17 +21,6 @@
         {
           "doc": 5472066670459624325,
           "text": "zashekanka"
-        }
-      ]
-    },
-    {
-      "id": 2109180304,
-      "doc": 5319161050128459957,
-      "text": "developer",
-      "badges": [
-        {
-          "doc": 5319161050128459957,
-          "text": "developer"
         }
       ]
     },
@@ -80,5 +69,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQC\/pR1WCNSJ\/4vSzlOGT9UOAbmf1j0Moq3hVoY3HWvZ3gIhAJDMI2v8LnpZLXkLC9F5\/8oLA4xFRPbDr4NvFAMWsV2V"
+  "sig": "MEUCIDNh5Mgnt0NMvv4l15kW5U7+is8eN0xgkmVm7Qj6VDTcAiEAxmbZUa28UfqkvWVX36WLJsYs8PHcn\/axybL3y4iLTUE="
 }
