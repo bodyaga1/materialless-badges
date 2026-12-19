@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797692285919,
+  "updated": 1797695084562,
   "refresh": 15,
   "users": [
     {
@@ -63,6 +63,10 @@
         {
           "doc": 6042065811969937004,
           "text": ""
+        },
+        {
+          "doc": 5451607550795458528,
+          "text": "рей-трахер"
         }
       ]
     },
@@ -78,5 +82,5 @@
       ]
     }
   ],
-  "sig": "MEQCICanejza66lRvXcNUInUGa\/pD4zyIrNL6UoQzmwEUykYAiAZTKljuyolsC5koJkQ35zUoCtWjUdmJ3mPaVd3Qscupw=="
+  "sig": "MEUCIQDfB8YjawkJOb6\/3YlSD+Gug1\/XylWaf+gYOZU3Bq78LgIgQElpinD+rn7mGQNHJKy+ox6UaLU0yZQ7hzJcz\/JxUbE="
 }
