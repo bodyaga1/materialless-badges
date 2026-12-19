@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797695131172,
+  "updated": 1797695136181,
   "refresh": 15,
   "users": [
     {
@@ -53,13 +53,9 @@
     },
     {
       "id": 6432884566,
-      "doc": 6042065811969937004,
-      "text": "",
+      "doc": 5451607550795458528,
+      "text": "рей-трахер",
       "badges": [
-        {
-          "doc": 6042065811969937004,
-          "text": ""
-        },
         {
           "doc": 5451607550795458528,
           "text": "рей-трахер"
@@ -78,5 +74,5 @@
       ]
     }
   ],
-  "sig": "MEUCIBsIbvw4GsGIaqGCq2EUAlAl+WgFA\/GEi\/78aLAtZDaRAiEA\/63pPlp0vmVsS+syhddQOMReADKFo7F3cancoUcZ0gY="
+  "sig": "MEUCIQDNfvMfEBB0VCm5cicg41jUO7B+tYX5SY6I\/M4EXbwePgIgIhfe8Q7qnpBmie3YUulOK63DyikmFWN86DLnqkNHHtw="
 }
