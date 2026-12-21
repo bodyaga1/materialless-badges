@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797856021542,
+  "updated": 1797884019138,
   "refresh": 5,
   "users": [
     {
@@ -52,6 +52,17 @@
       ]
     },
     {
+      "id": 5512674133,
+      "doc": 5221994166745054592,
+      "text": "Елена",
+      "badges": [
+        {
+          "doc": 5221994166745054592,
+          "text": "Елена"
+        }
+      ]
+    },
+    {
       "id": 5714769221,
       "doc": 5319161050128459957,
       "text": "developer",
@@ -85,5 +96,5 @@
       ]
     }
   ],
-  "sig": "MEUCIQCFSXCxyh9c6dtOKfNvnIWumYxuQxZyjE\/L+Ft4na7KzwIgUR911g8OK0aFGZUYGliCKj2K\/KVoTqBiap+0G0KdSWQ="
+  "sig": "MEYCIQD05kBzL8swOBHD8yqAH9eyc9YNSoR6SQo5xF9BvpsuKgIhAOuuSrargngquOquxzVTj7OeBrD7EkDVPEKp4gemX1dU"
 }
