@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated": 1797803619143,
-  "refresh": 15,
+  "updated": 1797829138044,
+  "refresh": 30,
   "users": [
     {
       "id": -2637021263,
@@ -74,5 +74,5 @@
       ]
     }
   ],
-  "sig": "MEMCH2dlhIMYjynPKEXnl2o62TgY+jCyEoUUYU+m46klOdECIA8IjWQzKHOITWIJF6IW19st9HJYnL\/fQ41Q4t3G18yI"
+  "sig": "MEUCIHzelZk592K5QZhiJHhiKLJeS4VElr9G9PSK02mJsM+jAiEAokbTqRhplaIt\/L4z0oSFyLv8\/qvHQ5sHZ1vr5rEovFE="
 }
