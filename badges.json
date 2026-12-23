@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1797884019138,
+  "updated": 1797998544043,
   "refresh": 5,
   "users": [
     {
@@ -85,6 +85,17 @@
       ]
     },
     {
+      "id": 8039254243,
+      "doc": 5193018431875587270,
+      "text": "Не отвечатт",
+      "badges": [
+        {
+          "doc": 5193018431875587270,
+          "text": "Не отвечатт"
+        }
+      ]
+    },
+    {
       "id": 8377586349,
       "doc": 5267373150517076142,
       "text": "даня",
@@ -96,5 +107,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQD05kBzL8swOBHD8yqAH9eyc9YNSoR6SQo5xF9BvpsuKgIhAOuuSrargngquOquxzVTj7OeBrD7EkDVPEKp4gemX1dU"
+  "sig": "MEUCIEmQ4iIZLQMf9Ucvp6YBIpFZmom45dOwoA04an96LurgAiEAubO8wj0M3aA8UMYVO4515mlg8Wp2mPnd\/65+rFVzUuA="
 }
