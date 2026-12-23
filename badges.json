@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798030431872,
+  "updated": 1798031902391,
   "refresh": 5,
   "users": [
     {
@@ -16,11 +16,11 @@
     },
     {
       "id": -2637021263,
-      "doc": 5425081124105777976,
+      "doc": 5282773726419528656,
       "text": "dev channel",
       "badges": [
         {
-          "doc": 5425081124105777976,
+          "doc": 5282773726419528656,
           "text": "dev channel"
         }
       ]
@@ -107,5 +107,5 @@
       ]
     }
   ],
-  "sig": "MEQCIDOeZn95YICbhpSFL0tl5wom5sv2OJ5TPjLI+Hvq2HD7AiADxPyLyznQHYPEnueX55nmnu1Oht0LLcf7ltJN+f\/xJQ=="
+  "sig": "MEYCIQCjQYd+nGI+a6HhXYdAm7Al5nPWWYs+U\/NUQ4oDnsMagQIhAJJA16A5oopKPw30CLdQNK7Zcu0gKCTLO2Jbixfa2KUW"
 }
