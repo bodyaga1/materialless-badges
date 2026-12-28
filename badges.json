@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798488783098,
+  "updated": 1798495121141,
   "refresh": 5,
   "users": [
     {
@@ -64,13 +64,9 @@
     },
     {
       "id": 5714769221,
-      "doc": 5282773726419528656,
-      "text": "developer",
+      "doc": 0,
+      "text": "materialless Supporter #0001 · 2026-12-28",
       "badges": [
-        {
-          "doc": 5282773726419528656,
-          "text": "developer"
-        },
         {
           "doc": 0,
           "text": "materialless Supporter #0001 · 2026-12-28"
@@ -111,5 +107,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQCtgfkDHKbpXzQxcLGUlB1Buyjo+s3v8SXsqMteXU0AnwIhAOL2dMR7rmAKvUuNvb9dm58xREOU2O1VFywv3vNyHgMB"
+  "sig": "MEUCIB2NtwQ9A6dZWyadcaGI0I7JxAGkYfMXBA8Sn27A5oDdAiEA2Q\/JtxfmhX1D5zyaKgh0pyQaVSqsAurb\/4DXe7L2FeM="
 }
