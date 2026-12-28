@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798498398257,
+  "updated": 1798498417106,
   "refresh": 5,
   "users": [
     {
@@ -85,6 +85,10 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0001 · 2026-12-28 · NewYear2027"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0001 · 2026-12-28 · Orbit"
         }
       ]
     },
@@ -122,5 +126,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQCFbX5vyqNgPMi1CnB2akw1y3HtdypSTHFQBYlYp9Cl9QIhALONSyBI7v9nkSKGP3NKeiPLiUP4X8JL8V0WHlLgmZKy"
+  "sig": "MEUCICwAifu+jvepwRK4Cnu0HuspjlnW2wzK5n8EI4f4CK63AiEA2Q5eDfVgIGMlw\/YEuKJTTzOdSHb+EOP7eqs4ANp\/B8Q="
 }
