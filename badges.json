@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798623491406,
+  "updated": 1798623498393,
   "refresh": 5,
   "users": [
     {
@@ -67,6 +67,10 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0000 · 2026-12-30 · SupporterDiamond"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0000 · 2026-12-30 · SupporterSilver"
         }
       ]
     },
@@ -193,5 +197,5 @@
       ]
     }
   ],
-  "sig": "MEQCIFGl\/pajLXMACIY9sFjzf4Wv7NpiG7WtiakUGCM4cYdIAiAXdzFL3I9J1MxHsOBxx+ImT7c6BEhi9j+hpM7M+Ndxyg=="
+  "sig": "MEYCIQCelj+OGld32v8pLwQfsu85GXUTs3KmMEiJK4gALIEdWAIhAN2oaa7HyEEaPnHp+9ifHXbmAhNWRDEFtgbyCkdcryTC"
 }
