@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798617244615,
+  "updated": 1798621597058,
   "refresh": 5,
   "users": [
     {
@@ -60,6 +60,17 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0000 · 2026-12-30 · SupporterDiamond"
+        }
+      ]
+    },
+    {
+      "id": -9200854036608743024,
+      "doc": 0,
+      "text": "materialless Supporter #0001 · 2026-12-30 · ClaudeOrange",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0001 · 2026-12-30 · ClaudeOrange"
         }
       ]
     },
@@ -186,5 +197,5 @@
       ]
     }
   ],
-  "sig": "MEUCIGCqmmyC+LTyDTqH81i8st+9dTVSlCmWJg0qfy1HvVyZAiEAodXR9P3CqaeI2dFs9Z5qvkS+jcJockb8jJ5fqQ1r+Kg="
+  "sig": "MEUCIQDLVrxuRkpEIQgUIIGjM15JIBPqpqaNe6kQWbOiqaa+kwIgYqXVsJbDzj5m2N6scrmhVXYV2WzEYdjHf2r5ZsD8f9A="
 }
