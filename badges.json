@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798553624476,
+  "updated": 1798612517836,
   "refresh": 5,
   "users": [
     {
@@ -41,6 +41,17 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0001 · 2026-12-29 · Pioneer"
+        }
+      ]
+    },
+    {
+      "id": -9205357632630524603,
+      "doc": 0,
+      "text": "materialless Supporter #0000 · 2026-12-30 · SupporterSilver",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0000 · 2026-12-30 · SupporterSilver"
         }
       ]
     },
@@ -156,5 +167,5 @@
       ]
     }
   ],
-  "sig": "MEUCIQCZTD8usl9ffHkgWUdUwTl1ABsQDvHzvUCJ\/07vFEHV1wIga1jAROI0JA4LFMDkG+eZV5y3QfpmB8eaiFs0EF3yEns="
+  "sig": "MEYCIQCdulaqJODXNPE3OtXVOdsToLzRt6qACr63IDUNttGAvAIhAPa7sxCUqK4VNO0IUR0QwOVwIkg5tBDuSLF99li0IdlF"
 }
