@@ -1,19 +1,8 @@
 {
   "v": 1,
-  "updated": 1798634930838,
+  "updated": 1798634983529,
   "refresh": 5,
   "users": [
-    {
-      "id": -9223372034929371430,
-      "doc": 0,
-      "text": "materialless:client-access:denied",
-      "badges": [
-        {
-          "doc": 0,
-          "text": "materialless:client-access:denied"
-        }
-      ]
-    },
     {
       "id": -9223372031646926340,
       "doc": 0,
@@ -283,5 +272,5 @@
       ]
     }
   ],
-  "sig": "MEUCIFppJhN8vwBvKkTD5jEksZ4ghADDZ7QC0KpzKbaEcvVOAiEAgFuZH1w49YXsJz2ufcecZ0bF9RZu78XuXIg7LkCHsAc="
+  "sig": "MEUCIQDqXyAiQuL1posPgEJPe8MAFN77hsdj8t+xeP6wgsdKuAIgAs8+XZvwKIyr\/7Z\/Tvvfri+WvpQod6Nn1O8EossEZ4s="
 }
