@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798623399966,
+  "updated": 1798623412505,
   "refresh": 5,
   "users": [
     {
@@ -96,6 +96,17 @@
       ]
     },
     {
+      "id": 5714769221,
+      "doc": 0,
+      "text": "materialless Supporter #0000 · 2026-12-30",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0000 · 2026-12-30"
+        }
+      ]
+    },
+    {
       "id": 6432884566,
       "doc": 5451607550795458528,
       "text": "рей-трахер",
@@ -129,5 +140,5 @@
       ]
     }
   ],
-  "sig": "MEUCIDH6KGy+QFm7MhDbocwdgty9su\/ZuPCt7s08TDgLfPQNAiEAwMtnduVDRJPiY2ArxBn8IEcvzPvZg8oihjeXvQ3nC7o="
+  "sig": "MEQCIHPQSs9SEzH9F3d9W7N6AsBf79qGyXSybac2NUVoq2J9AiAqBp+01+Rl1jvQbh\/RH75oWyPTIPJp+EQDJq+amlFouA=="
 }
