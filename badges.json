@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798621882029,
+  "updated": 1798621942220,
   "refresh": 5,
   "users": [
     {
@@ -108,10 +108,6 @@
         {
           "doc": 5316672146645199690,
           "text": "казах"
-        },
-        {
-          "doc": 0,
-          "text": "materialless Supporter #0003 · 2026-12-30"
         }
       ]
     },
@@ -201,5 +197,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQCqe4dAOzMuRCihZZPcCF6Cvg22aCJXokAjXFK4AUPjYAIhAJX4ln66tshiLopRx87IqJjtcDyvoqo92k+yRYL0zcbL"
+  "sig": "MEYCIQDBT2P34t3stt9oaM3nugjTHJvcF75y4pdVQceb6YhR4QIhAL89f+mcdX41wHPpFbr0lE8+kvhTwaMXcxnIqu2Q2C5Z"
 }
