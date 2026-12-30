@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798621942220,
+  "updated": 1798621953439,
   "refresh": 5,
   "users": [
     {
@@ -30,6 +30,17 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0001 · 2026-12-29 · GuitarAzusa"
+        }
+      ]
+    },
+    {
+      "id": -9209861236047259942,
+      "doc": 0,
+      "text": "materialless Supporter #0003 · 2026-12-30 · Pioneer",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2026-12-30 · Pioneer"
         }
       ]
     },
@@ -197,5 +208,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQDBT2P34t3stt9oaM3nugjTHJvcF75y4pdVQceb6YhR4QIhAL89f+mcdX41wHPpFbr0lE8+kvhTwaMXcxnIqu2Q2C5Z"
+  "sig": "MEUCIQCgsfR01RJ2sL\/PWjhC46JJlF5s76wQ3PcIYgIvHLhNGAIgEgAwJ9JnsUIGxvWc\/1yj9eN1mhUh8dwaDl9Vb+8AvPQ="
 }
