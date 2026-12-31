@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798710678720,
+  "updated": 1798711299154,
   "refresh": 5,
   "users": [
     {
@@ -309,17 +309,6 @@
       ]
     },
     {
-      "id": 7226861205,
-      "doc": 0,
-      "text": "materialless Supporter #0003 · 2026-12-31 · Orbit",
-      "badges": [
-        {
-          "doc": 0,
-          "text": "materialless Supporter #0003 · 2026-12-31 · Orbit"
-        }
-      ]
-    },
-    {
       "id": 8039254243,
       "doc": 5193018431875587270,
       "text": "Не отвечатт",
@@ -342,5 +331,5 @@
       ]
     }
   ],
-  "sig": "MEUCIQDyacMcxASKadFSKmYGnNP4rTZNzsjCWl0A4bMAsJic\/gIgC3nwjDU7QYsSUP0byEGADSmUetzZ5u9RStRMHuhXMY4="
+  "sig": "MEUCIEzHkdZIGtzulxTJDXNT5tUngo0lbMemBzvJLcOqzJ\/2AiEAz+zQ8sZwjkgZcsZ6dZdQoWw22oDQiXNDyUPyOzjbXFE="
 }
