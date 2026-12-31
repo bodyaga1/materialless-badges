@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798712949014,
+  "updated": 1798715069938,
   "refresh": 5,
   "users": [
     {
@@ -220,6 +220,17 @@
       ]
     },
     {
+      "id": 1884472037,
+      "doc": 0,
+      "text": "materialless Supporter #0003 · 2026-12-31 · Orbit",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2026-12-31 · Orbit"
+        }
+      ]
+    },
+    {
       "id": 1925404378,
       "doc": 5472066670459624325,
       "text": "zashekanka",
@@ -350,5 +361,5 @@
       ]
     }
   ],
-  "sig": "MEUCIQDM6hPW6QuUA5FsCkzk5FuIr40x43hrjGktD1+25UhvNgIgAfENd3PptBbeV9FhnG9j6Ovkwe\/M9V0SJ7vihPt+DBU="
+  "sig": "MEQCIHnNT1ibxrPs\/NEBO67AlvID8XLzqUcq0swkuiJqYqXTAiAITVaxnke8c776VWQ8eoRd0RNAxdjiw+pE8CFtPAep2g=="
 }
