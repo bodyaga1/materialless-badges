@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798726059106,
+  "updated": 1798752581036,
   "refresh": 5,
   "users": [
     {
@@ -64,6 +64,25 @@
       ]
     },
     {
+      "id": -9214364828649633533,
+      "doc": 0,
+      "text": "materialless Supporter #0003 · 2026-12-31 · GuitarYui",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2026-12-31 · GuitarYui"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0002 · 2026-12-31 · GuitarMio"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0002 · 2026-12-31 · GuitarAzusa"
+        }
+      ]
+    },
+    {
       "id": -9209861236047259942,
       "doc": 0,
       "text": "materialless Supporter #0003 · 2026-12-30 · Pioneer",
@@ -104,6 +123,17 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0002 · 2026-12-30 · Pioneer"
+        }
+      ]
+    },
+    {
+      "id": -9209861229022263037,
+      "doc": 0,
+      "text": "materialless Supporter #0004 · 2026-12-31 · Pioneer",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0004 · 2026-12-31 · Pioneer"
         }
       ]
     },
@@ -187,6 +217,25 @@
       ]
     },
     {
+      "id": -9205357629394892541,
+      "doc": 0,
+      "text": "materialless Supporter #0005 · 2026-12-31 · SupporterGold",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0005 · 2026-12-31 · SupporterGold"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2026-12-31 · SupporterDiamond"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2026-12-31 · SupporterSilver"
+        }
+      ]
+    },
+    {
       "id": -9200854036608743024,
       "doc": 0,
       "text": "materialless Supporter #0001 · 2026-12-30 · ClaudeOrange",
@@ -205,6 +254,17 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0000 · 2026-12-30 · ClaudeOrange"
+        }
+      ]
+    },
+    {
+      "id": -9200854029767522045,
+      "doc": 0,
+      "text": "materialless Supporter #0002 · 2026-12-31 · ClaudeOrange",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0002 · 2026-12-31 · ClaudeOrange"
         }
       ]
     },
@@ -359,7 +419,22 @@
           "text": "даня"
         }
       ]
+    },
+    {
+      "id": 8950401283,
+      "doc": 0,
+      "text": "materialless Supporter #0004 · 2026-12-31",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0004 · 2026-12-31"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0004 · 2026-12-31 · Orbit"
+        }
+      ]
     }
   ],
-  "sig": "MEUCIBPvjx7bbmr+vQT4kmw7ISZie8yIoWakbs1PQGRzmhPkAiEAmYSVflmKdHVtvzUDj6QjV52Wq6oonBIG4g1dRMhXqbc="
+  "sig": "MEUCIAhDgeOvetaxrQl7k93lFb1QX4lEHX\/MmWmBLXCuIcONAiEAyVBVLiMg6RQIYQcD2gO0cTgtvnV0v\/15G+ObXf44ss0="
 }
