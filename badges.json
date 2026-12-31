@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798711299154,
+  "updated": 1798712949014,
   "refresh": 5,
   "users": [
     {
@@ -164,6 +164,14 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0002 · 2026-12-31 · SupporterDiamond"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0004 · 2026-12-31 · SupporterGold"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0002 · 2026-12-31 · SupporterSilver"
         }
       ]
     },
@@ -309,6 +317,17 @@
       ]
     },
     {
+      "id": 7226861205,
+      "doc": 0,
+      "text": "materialless Supporter #0003 · 2026-12-31",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2026-12-31"
+        }
+      ]
+    },
+    {
       "id": 8039254243,
       "doc": 5193018431875587270,
       "text": "Не отвечатт",
@@ -331,5 +350,5 @@
       ]
     }
   ],
-  "sig": "MEUCIEzHkdZIGtzulxTJDXNT5tUngo0lbMemBzvJLcOqzJ\/2AiEAz+zQ8sZwjkgZcsZ6dZdQoWw22oDQiXNDyUPyOzjbXFE="
+  "sig": "MEUCIQDM6hPW6QuUA5FsCkzk5FuIr40x43hrjGktD1+25UhvNgIgAfENd3PptBbeV9FhnG9j6Ovkwe\/M9V0SJ7vihPt+DBU="
 }
