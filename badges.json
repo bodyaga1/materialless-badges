@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798809328077,
+  "updated": 1798825226284,
   "refresh": 5,
   "users": [
     {
@@ -60,6 +60,14 @@
         {
           "doc": 0,
           "text": "materialless Supporter #0002 · 2026-12-30 · GuitarYui"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2027-01-01 · GuitarMio"
+        },
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0003 · 2027-01-01 · GuitarAzusa"
         }
       ]
     },
@@ -480,5 +488,5 @@
       ]
     }
   ],
-  "sig": "MEYCIQDWeru6tPJp37avHLVmAMDPaYmCL3QVlTMlDcm7Rmq\/wQIhAMnKGONxERRkkC9UEW5\/IKJ4JRWn+JhXZ\/QDh5DnSYp3"
+  "sig": "MEQCIDV9Ri6cHX4OnMbnvVg0RmLvKT\/G+YsyotX\/zgAINPv7AiBJ+0mfgxssYJAMImpv\/J\/lNq1Lsfr15pVHQ0TEJLYI3A=="
 }
