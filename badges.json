@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": 1798752581036,
+  "updated": 1798809328077,
   "refresh": 5,
   "users": [
     {
@@ -269,6 +269,50 @@
       ]
     },
     {
+      "id": -9196350433375783611,
+      "doc": 0,
+      "text": "materialless Supporter #0001 · 2027-01-01 · EndCrystal",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0001 · 2027-01-01 · EndCrystal"
+        }
+      ]
+    },
+    {
+      "id": -9191846833748413115,
+      "doc": 0,
+      "text": "materialless Supporter #0001 · 2027-01-01 · TotemOfUndying",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0001 · 2027-01-01 · TotemOfUndying"
+        }
+      ]
+    },
+    {
+      "id": -9187343234121042619,
+      "doc": 0,
+      "text": "materialless Supporter #0001 · 2027-01-01 · Skippy",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0001 · 2027-01-01 · Skippy"
+        }
+      ]
+    },
+    {
+      "id": -9182839634493672123,
+      "doc": 0,
+      "text": "materialless Supporter #0001 · 2027-01-01 · GoldenApple",
+      "badges": [
+        {
+          "doc": 0,
+          "text": "materialless Supporter #0001 · 2027-01-01 · GoldenApple"
+        }
+      ]
+    },
+    {
       "id": -2637021263,
       "doc": 5282773726419528656,
       "text": "dev channel",
@@ -436,5 +480,5 @@
       ]
     }
   ],
-  "sig": "MEUCIAhDgeOvetaxrQl7k93lFb1QX4lEHX\/MmWmBLXCuIcONAiEAyVBVLiMg6RQIYQcD2gO0cTgtvnV0v\/15G+ObXf44ss0="
+  "sig": "MEYCIQDWeru6tPJp37avHLVmAMDPaYmCL3QVlTMlDcm7Rmq\/wQIhAMnKGONxERRkkC9UEW5\/IKJ4JRWn+JhXZ\/QDh5DnSYp3"
 }
